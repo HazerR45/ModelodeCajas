@@ -1,0 +1,26 @@
+a {display: block; 
+    background-color: green;}
+
+body {margin: 0;}
+
+img {display: block;}
+
+#menu {background-color: yellow; 
+    margin: 0; 
+    padding: 0;}
+
+#menu li {background-color: blue; 
+    box-sizing: border-box;
+    color: white;
+    display: inline-block; 
+    padding: 20px;
+    text-align: center; 
+    width: 32%;}
+
+#menu ul {margin: 0;}
+
+#titulo {background-color: bisque; 
+    border-bottom: 10px solid blue; 
+    padding: 30px; 
+    position: sticky; 
+    top: 0px;}

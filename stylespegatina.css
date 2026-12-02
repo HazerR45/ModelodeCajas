@@ -1,0 +1,9 @@
+body {margin: 0;}
+
+h2 {margin-top: 50px;}
+
+#titulo {background-color: bisque; 
+    border-bottom: 10px solid blue; 
+    padding: 30px; 
+    position: sticky; 
+    top: 0px;}
